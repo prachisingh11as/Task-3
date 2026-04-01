@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Weather & Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Weather & Quiz App</h1>
+        <p>Check the weather and test your knowledge!</p>
+    </header>
+
+    <main>
+        <!-- Weather Section -->
+        <section class="weather-section">
+            <h2>🌤️ Current Weather</h2>
+            <div class="weather-controls">
+                <input type="text" id="cityInput" placeholder="Enter city name..." value="London">
+                <button id="getWeatherBtn">Get Weather</button>
+            </div>
+            <div class="weather-card" id="weatherCard">
+                <div class="loading">Enter a city and click "Get Weather"</div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section">
+            <h2>📝 Knowledge Quiz</h2>
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-question" id="question"></div>
+                <div class="quiz-options" id="options"></div>
+                <div class="quiz-feedback" id="feedback"></div>
+                <button id="nextBtn" style="display: none;">Next Question</button>
+            </div>
+            <div class="quiz-score" id="score"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data from OpenWeatherMap API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
